@@ -1,0 +1,9 @@
+# Nickname 1: comes right after the greeting. One per line. Replace these with your own!
+Captain
+Professor
+Chief
+Champ
+Boss
+Maestro
+Sir
+Madam
